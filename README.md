@@ -78,3 +78,4 @@ uvicorn app.main:app --reload --port 8000
 
 ## 📄 License
 This project is for personal backup and development.
+# Smart-AI-Travel-Planner-
